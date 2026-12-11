@@ -10,7 +10,8 @@ print("LEITE            R$ 5,49")
 print("------------------------")
 
 print("TOTAL = 8.90 + 2.50 12.00 + 5.49")
-print(" F TOTAL                R$ {TOTAL :2F}". replace(".",","))
+total = 8.90 + 2.50 + 12.90 + 5.49
+print(f"TOTAL                R$ {total:.2f}".replace(".", ","))
 print("=============================")
 print("PAGAMENTO APROVADO")
 print("Obrigado e volte sempre")
