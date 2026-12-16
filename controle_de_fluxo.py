@@ -37,7 +37,11 @@ if idade >= 18 :
 elif acompanhante == True :
         print("consgue chamar o acompamhante")
 else :
-      print("nao pode entrar ")        
+      print("nao pode entrar ")       
+
+
+
+
 
 
 
